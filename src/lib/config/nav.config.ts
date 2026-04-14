@@ -3,7 +3,7 @@ import type { NavItem, NavSection } from '$lib/types/nav';
 export const MAX_NAV_DEPTH = 3;
 
 export const topNavSections: NavSection[] = [
-	{ id: 'dashboard', label: 'Dashboard', href: '/' },
+	{ id: 'editor', label: 'Editor', href: '/' },
 	{ id: 'examples', label: 'Examples', href: '/examples' },
 	{ id: 'docs', label: 'Docs', href: '/docs' }
 ];
@@ -13,7 +13,7 @@ export const leftNavItems: NavItem[] = [
 		id: 'getting-started',
 		label: 'Getting Started',
 		children: [
-			{ id: 'overview', label: 'Overview', href: '/' },
+			{ id: 'editor', label: 'Tablature Editor', href: '/' },
 			{ id: 'installation', label: 'Installation', href: '/docs/installation' },
 			{
 				id: 'configuration',
